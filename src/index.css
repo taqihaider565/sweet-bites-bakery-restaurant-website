@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 30 50% 97%;
+    --foreground: 20 30% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 30% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 30% 20%;
+
+    --primary: 340 65% 75%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 60% 85%;
+    --secondary-foreground: 200 40% 25%;
+
+    --muted: 30 30% 93%;
+    --muted-foreground: 20 15% 50%;
+
+    --accent: 160 45% 78%;
+    --accent-foreground: 160 40% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 30 30% 88%;
+    --input: 30 30% 88%;
+    --ring: 340 65% 75%;
+
+    --radius: 1rem;
+
+    --lavender: 270 50% 85%;
+    --lavender-foreground: 270 40% 25%;
+    --cream: 40 60% 94%;
+    --warm-brown: 20 30% 35%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-4 sm:px-6 lg:px-8 py-16 md:py-24;
+  }
+
+  .bakery-card {
+    @apply bg-card rounded-2xl shadow-soft overflow-hidden transition-all duration-300 hover:shadow-hover hover:-translate-y-1;
+  }
+
+  .bakery-badge {
+    @apply inline-block px-4 py-1.5 rounded-full text-sm font-medium bg-primary/15 text-primary;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent;
+  }
+}
